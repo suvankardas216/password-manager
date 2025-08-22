@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer components {
+    .mycontainer {
+        @apply container px-40 py-16 mx-auto;
+    }
+}
+
+/* Toast animation styles */
+@keyframes shrink {
+    from {
+        width: 100%;
+    }
+
+    to {
+        width: 0%;
+    }
+}
+
+/* Additional custom styles */
+.toast-enter {
+    transform: translateX(100%);
+    opacity: 0;
+}
+
+.toast-enter-active {
+    transform: translateX(0);
+    opacity: 1;
+    transition: all 300ms ease-in-out;
+}
+
+.toast-exit {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.toast-exit-active {
+    transform: translateX(100%);
+    opacity: 0;
+    transition: all 300ms ease-in-out;
+}
